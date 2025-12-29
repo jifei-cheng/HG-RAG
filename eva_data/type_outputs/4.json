@@ -1,0 +1,302 @@
+[
+  {
+    "id": 151,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Glycine?",
+    "answer": "Normal: 242.0 +/- 44.0 uM in Blood; 258.0 +/- 64.0 uM in Blood; >10 uM in Bile\nAbnormal: 229.8 +/- 50.7 uM in Blood; 238.0 +/- 45.5 uM in Blood; 234.9 +/- 181.1 uM in Blood"
+  },
+  {
+    "id": 152,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Creatine?",
+    "answer": "Normal: 30.1 +/- 12.3 uM in Blood; 54.8 +/-  21.0 uM in Blood; 87 +/- 19 uM in Blood\nAbnormal: 33.8 +/- 37.7 uM in Blood; 40.3 (28.3-56.6) uM in Blood; 528 +/- 42 uM in Blood"
+  },
+  {
+    "id": 153,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Cysteine?",
+    "answer": "Normal: 131.00 +/- 40.00 uM in Blood; 197.00 +/- 56.00 uM in Blood; 24-100 uM in Blood\nAbnormal: 0.355 (0.157-1.146) uM in Blood; 0.420 (0.154-0.874) uM in Blood; 0.415 (0.199-1.038) uM in Blood"
+  },
+  {
+    "id": 154,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for 2-Hydroxybutyric acid?",
+    "answer": "Normal: 26.9(32.92) uM in Blood; 8.00-80.0 uM in Blood\nAbnormal: 26.96 +/- 13.11 uM in Blood; 16.93 +/- 8.17 uM in Blood; 21.4 (5.6) uM in Blood"
+  },
+  {
+    "id": 155,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Eicosapentaenoic acid?",
+    "answer": "Normal: 0.435 +/- 0.010 uM in Blood; 11.0 +/- 8.3 uM in Blood; 2100.0 +/- 990.0 uM in Blood\nAbnormal: 11.0 +/- 7.3 uM in Blood; 10.6 +/- 7.2 uM in Blood; 11.9 +/- 7.6 uM in Blood"
+  },
+  {
+    "id": 156,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Formic acid?",
+    "answer": "Normal: 106.5 +/- 91.2 uM in Blood; 121.7 +/- 97.8 uM in Blood; 224.5 +/- 119.8 uM in Blood\nAbnormal: 19.8 +/- 6.8 uM in Blood; 171.7 +/- 73.9 uM in Blood; 1630 (543 - 2717) uM in Blood"
+  },
+  {
+    "id": 157,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for 2-Ethylhexanoic acid?",
+    "answer": "Normal: 254.256 (0-4345.472) nmol/g wet feces in Feces\nAbnormal: 46.228 (0-416.0559) nmol/g wet feces in Feces; 115.571 (0-808.998) nmol/g wet feces in Feces"
+  },
+  {
+    "id": 158,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Xanthine?",
+    "answer": "Normal: 0.7 +/- 0.2 uM in Blood; 0.9  +/- 0.1 uM in Blood; <1.00 uM in Blood\nAbnormal: 2.2 +/- 0.3 uM in Blood; 6.8 uM in Blood; 12.4 uM in Blood"
+  },
+  {
+    "id": 159,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Proline?",
+    "answer": "Normal: 168.0 (108.0-228.0) uM in Blood; 177.5 +/- 38.6 uM in Blood; 198.3 +/- 64.8 uM in Blood\nAbnormal: 164.6 +/- 49.5 uM in Blood; 197.2 +/- 71.5 uM in Blood; 159.9 +/- 86.3 uM in Blood"
+  },
+  {
+    "id": 160,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Propylene glycol?",
+    "answer": "Normal: 0.0-5.0 uM in Blood; 2.0 (0.0-5.0) uM in Blood; 22.3 +/- 3.3 uM in Blood\nAbnormal: 7.0 (2.9) uM in Blood; 6.6 (1.9) uM in Blood; 36.3 +/- 19.9 uM in Blood"
+  },
+  {
+    "id": 161,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Ornithine?",
+    "answer": "Normal: 27-86 uM in Blood; 55.0 (39.0-71.0) uM in Blood; 93.8 +/- 41.3 uM in Blood\nAbnormal: 30.5 (12.1) uM in Blood; 55.2 +/- 15.4 uM in Blood; 26.0 (10.8) uM in Blood"
+  },
+  {
+    "id": 162,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Urea?",
+    "answer": "Normal: 4530.0 (2590.0 - 6470.0) uM in Blood; 6074.6 +/- 2154.2 uM in Blood\nAbnormal: 1998.16-2497.70 uM in Blood; 3500.0 +/- 1500.0 uM in Blood"
+  },
+  {
+    "id": 163,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Asparagine?",
+    "answer": "Normal: 23-79 uM in Blood; 33-77 uM in Blood; 36-87 uM in Blood\nAbnormal: 25.6 (10.3) uM in Blood; 54.1 +/- 21.7 uM in Blood"
+  },
+  {
+    "id": 164,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Phenol?",
+    "answer": "Normal: 0.86 +/- 0.63 uM in Blood; 6.38 +/- 2.13 uM in Blood; 6.383 +/- 2.128 uM in Blood\nAbnormal: 58.44 +/- 39.32 uM in Blood; 28.723 +/- 41.489 uM in Blood"
+  },
+  {
+    "id": 165,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Histidine?",
+    "answer": "Normal: 75.0 +/- 20.0 uM in Blood; 86.0 +/- 10.0 uM in Blood; 89.0 +/- 11.0 uM in Blood\nAbnormal: 86.0 +/- 21.4 uM in Blood; 90.7 +/- 18.4 uM in Blood; 46.1 +/- 17.5 uM in Blood"
+  },
+  {
+    "id": 166,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Sulfate?",
+    "answer": "Normal: 215.5 +/- 3.3 uM in Blood; 490.0 (310.0-580.0) uM in Blood\nAbnormal: 186 umol/mmol creatinine in Urine; 857 umol/mmol creatinine in Urine"
+  },
+  {
+    "id": 167,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Isoleucine?",
+    "answer": "Normal: 40.0 +/- 20.0 uM in Blood; 64.0 +/- 13.0 uM in Blood; 69.0 +/- 13.0 uM in Blood\nAbnormal: 44.6 +/- 21.5 uM in Blood; 477 uM in Blood"
+  },
+  {
+    "id": 168,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Tryptophan?",
+    "answer": "Normal: 54.5 +/- 9.7 uM in Blood\nAbnormal: 63.6 uM in Blood"
+  },
+  {
+    "id": 169,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Pyroglutamic acid?",
+    "answer": "Normal: 19.5 +/- 3.7 uM in Blood\nAbnormal: 87.00 (13.00-161.00) uM in Blood; 3.5 (3.00-4.00) uM in Blood"
+  },
+  {
+    "id": 170,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Glutamic acid?",
+    "answer": "Normal: 10-80 uM in Blood; 15-80 uM in Blood; 8-80 uM in Blood\nAbnormal: 72 +/- 36.9 uM in Blood; 32.7 +/- 18.0 uM in Blood; 34.7 +/- 26.0 uM in Blood"
+  },
+  {
+    "id": 171,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for D-Glucose?",
+    "answer": "Normal: 3100-5600 uM in Blood; 3890-5550 uM in Blood; 4860 (4670-5190) uM in Blood\nAbnormal: >11100 uM in Blood; 1000-4100 uM in Blood; >7000 uM in Blood"
+  },
+  {
+    "id": 172,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Leucine?",
+    "answer": "Normal: 134.0 +/- 20.0 uM in Blood; 160.0 +/- 27.0 uM in Blood; 70.0 +/- 25.0 uM in Blood\nAbnormal: 67.3 (34.6) uM in Blood; 60.0 (46.9) uM in Blood; 74.8 +/- 34.3 uM in Blood"
+  },
+  {
+    "id": 173,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Glycerol?",
+    "answer": "Normal: 40.0 +/- 19.0 uM in Blood; 43.0 +/-  9.0 uM in Blood\nAbnormal: 133.9 +/- 87.8 uM in Blood; 281.8 +/- 111.7 uM in Blood"
+  },
+  {
+    "id": 174,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Ammonium?",
+    "answer": "Normal: 21630-114850 uM in Sweat; 22-55 uM in Blood; <40 uM in Blood\nAbnormal: 86 uM in Blood; 78 uM in Blood"
+  },
+  {
+    "id": 175,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Creatinine?",
+    "answer": "Normal: 29.17-82.22 uM in Blood; 69.65 +/- 9.88 uM in Amniotic Fluid; 82.6 +/- 26.2 uM in Blood\nAbnormal: 203.328 uM in Blood; 50.1 (12.6) uM in Blood; 48.0 (11.9) uM in Blood"
+  },
+  {
+    "id": 176,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Urocanic acid?",
+    "answer": "Normal: 0.43 +/- 0.33 uM in Blood\nAbnormal: 6.872 umol/mmol creatinine in Urine; 158-202 umol/mmol creatinine in Urine"
+  },
+  {
+    "id": 177,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Citric acid?",
+    "answer": "Normal: 190.0 (30.0-400.0) uM in Blood; 54.2 +/- 0.8 uM in Blood\nAbnormal: 80.2 +/- 44.9 uM in Blood"
+  },
+  {
+    "id": 178,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Methionine?",
+    "answer": "Normal: 13-45 uM in Blood; 25.0 (21.0-29.0) uM in Blood; 33.4 +/- 9 uM in Blood\nAbnormal: 25.6 +/- 5.4 uM in Blood; 29.5 +/- 7.5 uM in Blood; 100-800 uM in Blood"
+  },
+  {
+    "id": 179,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Lysine?",
+    "answer": "Normal: 164.0 +/- 28.0 uM in Blood; 190.0 +/- 60.0 uM in Blood; 198.0 +/- 31.0 uM in Blood\nAbnormal: 128.2 +/- 55.3 uM in Blood; 70 (32-179) uM in Blood"
+  },
+  {
+    "id": 180,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Glutamine?",
+    "answer": "Normal: 380-780 uM in Blood\nAbnormal: 150.4 (128.0) uM in Blood; 174.3 (216.4) uM in Blood; 376.8 +/- 114.3 uM in Blood"
+  },
+  {
+    "id": 181,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Threonine?",
+    "answer": "Normal: 127.7 +/- 41 uM in Blood; 43-150 uM in Blood; 47-150 uM in Blood\nAbnormal: 73.8 +/- 29.5 uM in Blood; 84.5 +/- 28.8 uM in Blood; 83.4 +/- 47.8 uM in Blood"
+  },
+  {
+    "id": 182,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Serine?",
+    "answer": "Normal: 159.8 +/- 26.6 uM in Blood; 62-161 uM in Blood; 76-180 uM in Blood\nAbnormal: 135.3 (45.2) uM in Blood; 148.4 (52.2) uM in Blood; 92.4 +/- 29.9 uM in Blood"
+  },
+  {
+    "id": 183,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Arginine?",
+    "answer": "Normal: 10-66 uM in Blood; 101 (72.5-112) uM in Blood; 129.5 +/- 30 uM in Blood\nAbnormal: 68-422 uM in Blood; 125.6 (37.3) uM in Blood; 132.7 (50.7) uM in Blood"
+  },
+  {
+    "id": 184,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Dimethylamine?",
+    "answer": "Normal: 1.43 +/- 0.23 uM in Blood; 20.18 (3.33-53.22) uM in Blood; 3.3 +/- 1.5 uM in Blood\nAbnormal: 3.5 (1.4) uM in Blood; 4.0 (2.7) uM in Blood; 228.46 +/- 35.49 uM in Blood"
+  },
+  {
+    "id": 185,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Fumaric acid?",
+    "answer": "Normal: 0.49-1.4 uM in Blood; 1.5 (0.0-4.0) uM in Blood\nAbnormal: 11.0 (2.00-20.0) uM in Cerebrospinal Fluid (CSF)"
+  },
+  {
+    "id": 186,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Lactic acid?",
+    "answer": "Normal: 450-2200 uM in Blood; <2100 uM in Blood\nAbnormal: >10 uM in Bile; 1172.1 (683.4) uM in Blood; 884.7 (369.2) uM in Blood"
+  },
+  {
+    "id": 187,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Aspartic acid?",
+    "answer": "Normal: 20.0 +/- 5.0 uM in Blood; 21.0 +/- 5.0 uM in Blood\nAbnormal: 36.0 +/- 9.0 uM in Blood; 3.9 (3.7-4.1) uM in Blood"
+  },
+  {
+    "id": 188,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Malic acid?",
+    "answer": "Normal: 12.0 (0.0-21.0) uM in Blood; 3.2 +/- 0.9 uM in Blood\nAbnormal: 480 (470-490) uM in Cellular Cytoplasm"
+  },
+  {
+    "id": 189,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Ethanol?",
+    "answer": "Normal: 0.00-33.0 uM in Blood; 15.0 (0.0-33.0) uM in Blood; 40.0 (0.0-80.0) uM in Blood\nAbnormal: 40.2 +/- 12.1 uM in Blood; 58.8 +/- 72.3 uM in Blood; 63.7 +/- 54.1 uM in Blood"
+  },
+  {
+    "id": 190,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Phenylalanine?",
+    "answer": "Normal: 48 (50-52) uM in Blood; 78.1 +/- 20.5 uM in Blood; 85.2 +/- 23 uM in Blood\nAbnormal: 60.3 +/- 16.8 uM in Blood; 66.5 +/- 14.6 uM in Blood; 49.6 (47.1-52.1) uM in Blood"
+  },
+  {
+    "id": 191,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Choline?",
+    "answer": "Normal: 27.5 +/- 3.3 uM in Blood; 6.0 +/- 0.3 uM in Blood\nAbnormal: 9.7 +/- 4.5 uM in Blood; 10.2 +/- 2.2 uM in Blood; 31.6 +/- 100.6 uM in Blood"
+  },
+  {
+    "id": 192,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for cis-Aconitic acid?",
+    "answer": "Normal: 10.1 +/- 3.1 uM in Breast Milk; 2 uM in Cerebrospinal Fluid (CSF)\nAbnormal: 2.80 +/- 2.11 uM in Saliva; 2.17 +/- 0.53 uM in Saliva; 2.72 +/- 0.53 uM in Saliva"
+  },
+  {
+    "id": 193,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Glycolic acid?",
+    "answer": "Normal: 34 uM in Blood; 50-123 uM in Blood\nAbnormal: 0 uM in Blood; 7.3 +/- 10.1 uM in Blood"
+  },
+  {
+    "id": 194,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for 1,5-Anhydrosorbitol?",
+    "answer": "Normal: 130.0 (95.0 - 178.0) uM in Blood; 150.0 (140 - 171) uM in Blood; 150.0 (73.0 - 243.0) uM in Blood\nAbnormal: 30.0 (9.7 - 66.4) uM in Blood; 62.0 +/- 38.0 uM in Blood"
+  },
+  {
+    "id": 195,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Phosphate?",
+    "answer": "Normal: 1400-2200 uM in Blood; 379.1 +/- 31.6 uM in Blood; 820.4 uM in Blood\nAbnormal: 450 +/- 30 uM in Blood; 290 +/- 50 uM in Blood; 2800 uM in Blood"
+  },
+  {
+    "id": 196,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Oxalic acid?",
+    "answer": "Normal: 22.2 uM in Blood; 6.43 +/- 1.06 uM in Blood; 9.2 +/- 2.7 uM in Blood\nAbnormal: 47.2 +/- 22.9 uM in Blood; 16.9 +/- 10.5 uM in Blood; 43.32 +/- 6.66 uM in Blood"
+  },
+  {
+    "id": 197,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Valine?",
+    "answer": "Normal: 212.3 +/- 61.3 uM in Blood; 266.3 +/- 61 uM in Blood\nAbnormal: 117.1 (33.4) uM in Blood; 114.8 (34.9) uM in Blood"
+  },
+  {
+    "id": 198,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for L-Tyrosine?",
+    "answer": "Normal: 143 +/- 35.3 uM in Blood; 32-124 uM in Blood; 54.5 +/- 9.7 uM in Blood\nAbnormal: 91.2 +/- 30.0 uM in Blood; 73.0 +/- 20.0 uM in Blood"
+  },
+  {
+    "id": 199,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Prolylhydroxyproline?",
+    "answer": "Normal: 0.87 +/- 1.0 uM in Cerebrospinal Fluid (CSF); 4.5-7.7 umol/mmol creatinine in Urine; 4.8-9.4 umol/mmol creatinine in Urine\nAbnormal: 0.086 +/- 0.016 uM in Cerebrospinal Fluid (CSF)"
+  },
+  {
+    "id": 200,
+    "type": 4,
+    "question": "What are the normal and abnormal concentration ranges for Methylamine?",
+    "answer": "Normal: 1.0 (0.37-4.0) uM in Blood\nAbnormal: 18.68 +/- 3.22 uM in Blood"
+  }
+]

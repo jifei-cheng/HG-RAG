@@ -1,0 +1,302 @@
+[
+  {
+    "id": 51,
+    "type": 2,
+    "question": "In Male, Adult (>18 years old), what disease might be indicated by Urea concentration of 1998.16-2497.70 uM in Blood?",
+    "answer": "Meningitis"
+  },
+  {
+    "id": 52,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by L-Asparagine concentration of 54.1 +/- 21.7 uM in Blood?",
+    "answer": "Lewy body disease"
+  },
+  {
+    "id": 53,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal Caprylic acid concentration in Feces?",
+    "answer": "Colorectal cancer"
+  },
+  {
+    "id": 54,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by L-Alanine concentration of 340 +/- 126.2 uM in Blood?",
+    "answer": "Alzheimer's disease"
+  },
+  {
+    "id": 55,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by L-Proline concentration of 159.9 +/- 86.3 uM in Blood?",
+    "answer": "Perillyl alcohol administration for cancer treatment"
+  },
+  {
+    "id": 56,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by abnormal Stearic acid concentration in Blood?",
+    "answer": "Perillyl alcohol administration for cancer treatment"
+  },
+  {
+    "id": 57,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by Glycerol concentration of 281.8 +/- 111.7 uM in Blood?",
+    "answer": "Ulcerative colitis"
+  },
+  {
+    "id": 58,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by L-Lactic acid concentration of 1172.1 (683.4) uM in Blood?",
+    "answer": "Missing teeth"
+  },
+  {
+    "id": 59,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by L-Lactic acid concentration of >10 uM in Bile?",
+    "answer": "Mitochondrial trifunctional protein deficiency"
+  },
+  {
+    "id": 60,
+    "type": 2,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by L-Histidine concentration of 86.0 +/- 21.4 uM in Blood?",
+    "answer": "Epilepsy"
+  },
+  {
+    "id": 61,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by L-Glutamic acid concentration of 34.7 +/- 26.0 uM in Blood?",
+    "answer": "Pancreatic cancer"
+  },
+  {
+    "id": 62,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal Malic acid concentration in Blood?",
+    "answer": "Schizophrenia"
+  },
+  {
+    "id": 63,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by Xanthine concentration of 6.8 uM in Blood?",
+    "answer": "Xanthinuria type 1"
+  },
+  {
+    "id": 64,
+    "type": 2,
+    "question": "In Not Specified, Adult (>18 years old), what disease might be indicated by L-Lysine concentration of 70 (32-179) uM in Blood?",
+    "answer": "2,4-dienoyl-CoA reductase deficiency"
+  },
+  {
+    "id": 65,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by L-Lactic acid concentration of 884.7 (369.2) uM in Blood?",
+    "answer": "Chronic progressive external ophthalmoplegia and Kearns-Sayre syndrome"
+  },
+  {
+    "id": 66,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal L-Lysine concentration in Blood?",
+    "answer": "Periodontal disease"
+  },
+  {
+    "id": 67,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by L-Arginine concentration of 125.6 (37.3) uM in Blood?",
+    "answer": "Obesity"
+  },
+  {
+    "id": 68,
+    "type": 2,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by Chloride ion concentration of 87000 (74000-95000) uM in Blood?",
+    "answer": "Bartter Syndrome, Type 3"
+  },
+  {
+    "id": 69,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by Ethanol concentration of 58.8 +/- 72.3 uM in Blood?",
+    "answer": "Crohn's disease"
+  },
+  {
+    "id": 70,
+    "type": 2,
+    "question": "In Not Specified, Adult (>18 years old), what disease might be indicated by L-Lysine concentration of 70 (32-179) uM in Blood?",
+    "answer": "Fumarase deficiency"
+  },
+  {
+    "id": 71,
+    "type": 2,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by L-Proline concentration of 197.2 +/- 71.5 uM in Blood?",
+    "answer": "Missing teeth"
+  },
+  {
+    "id": 72,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal L-Asparagine concentration in Blood?",
+    "answer": "Frontotemporal dementia"
+  },
+  {
+    "id": 73,
+    "type": 2,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by abnormal Caproic acid concentration in Feces?",
+    "answer": "Celiac disease"
+  },
+  {
+    "id": 74,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal Fumaric acid concentration in Feces?",
+    "answer": "Irritable bowel syndrome"
+  },
+  {
+    "id": 75,
+    "type": 2,
+    "question": "In Both, Elderly (>65 years old), what disease might be indicated by Fumaric acid concentration of 11.0 (2.00-20.0) uM in Cerebrospinal Fluid (CSF)?",
+    "answer": "Diverticular disease"
+  },
+  {
+    "id": 76,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by Choline concentration of 9.7 +/- 4.5 uM in Blood?",
+    "answer": "Eosinophilic esophagitis"
+  },
+  {
+    "id": 77,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by D-Glucose concentration of >11100 uM in Blood?",
+    "answer": "Hyperinsulinemic hypoglycemia, familial, 1, HHF1"
+  },
+  {
+    "id": 78,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by L-Lysine concentration of 128.2 +/- 55.3 uM in Blood?",
+    "answer": "Pyruvate carboxylase deficiency"
+  },
+  {
+    "id": 79,
+    "type": 2,
+    "question": "In Female, Adolescent (13-18 years old), what disease might be indicated by Glycolic acid concentration of 0 uM in Blood?",
+    "answer": "Primary hyperoxaluria I"
+  },
+  {
+    "id": 80,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by L-Aspartic acid concentration of 36.0 +/- 9.0 uM in Blood?",
+    "answer": "Colorectal cancer"
+  },
+  {
+    "id": 81,
+    "type": 2,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by L-Phenylalanine concentration of 60.3 +/- 16.8 uM in Blood?",
+    "answer": "Crohn's disease"
+  },
+  {
+    "id": 82,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by L-Lactic acid concentration of 884.7 (369.2) uM in Blood?",
+    "answer": "Mitochondrial pyruvate carrier deficiency"
+  },
+  {
+    "id": 83,
+    "type": 2,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by L-Threonine concentration of 73.8 +/- 29.5 uM in Blood?",
+    "answer": "Perillyl alcohol administration for cancer treatment"
+  },
+  {
+    "id": 84,
+    "type": 2,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by L-Threonine concentration of 73.8 +/- 29.5 uM in Blood?",
+    "answer": "Autism"
+  },
+  {
+    "id": 85,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by Creatinine concentration of 50.1 (12.6) uM in Blood?",
+    "answer": "21-Hydroxylase deficiency"
+  },
+  {
+    "id": 86,
+    "type": 2,
+    "question": "In Male, Adult (>18 years old), what disease might be indicated by L-Tyrosine concentration of 91.2 +/- 30.0 uM in Blood?",
+    "answer": "Crohn's disease"
+  },
+  {
+    "id": 87,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by L-Leucine concentration of 60.0 (46.9) uM in Blood?",
+    "answer": "Pregnancy"
+  },
+  {
+    "id": 88,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal L-Valine concentration in Blood?",
+    "answer": "Gout"
+  },
+  {
+    "id": 89,
+    "type": 2,
+    "question": "In Not Specified, Adult (>18 years old), what disease might be indicated by L-Cysteine concentration of 0.415 (0.199-1.038) uM in Blood?",
+    "answer": "Dementia"
+  },
+  {
+    "id": 90,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by L-Isoleucine concentration of 44.6 +/- 21.5 uM in Blood?",
+    "answer": "Maple syrup urine disease"
+  },
+  {
+    "id": 91,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by 2-Hydroxybutyric acid concentration of 26.96 +/- 13.11 uM in Blood?",
+    "answer": "Eosinophilic esophagitis"
+  },
+  {
+    "id": 92,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by L-Lactic acid concentration of >10 uM in Bile?",
+    "answer": "Mitochondrial complex I deficiency due to ACAD9 deficiency"
+  },
+  {
+    "id": 93,
+    "type": 2,
+    "question": "In Not Specified, Children (1-13 years old), what disease might be indicated by abnormal Benzoic acid concentration in Breath?",
+    "answer": "Eosinophilic esophagitis"
+  },
+  {
+    "id": 94,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by L-Phenylalanine concentration of 49.6 (47.1-52.1) uM in Blood?",
+    "answer": "Autism"
+  },
+  {
+    "id": 95,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by Ornithine concentration of 30.5 (12.1) uM in Blood?",
+    "answer": "Ulcerative colitis"
+  },
+  {
+    "id": 96,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by Succinic acid concentration of 5.6 (12.5) uM in Blood?",
+    "answer": "Missing teeth"
+  },
+  {
+    "id": 97,
+    "type": 2,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by L-Proline concentration of 159.9 +/- 86.3 uM in Blood?",
+    "answer": "Early preeclampsia"
+  },
+  {
+    "id": 98,
+    "type": 2,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by L-Lactic acid concentration of 884.7 (369.2) uM in Blood?",
+    "answer": "Lipoyltransferase 1 Deficiency"
+  },
+  {
+    "id": 99,
+    "type": 2,
+    "question": "In Not Specified, Not Specified, what disease might be indicated by abnormal Sucrose concentration in Feces?",
+    "answer": "Colorectal cancer"
+  },
+  {
+    "id": 100,
+    "type": 2,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by Ornithine concentration of 55.2 +/- 15.4 uM in Blood?",
+    "answer": "Lewy body disease"
+  }
+]
