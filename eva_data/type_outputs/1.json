@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "type": 1,
+    "question": "What metabolites are associated with Congenital chloride diarrhea?",
+    "answer": "Chloride ion"
+  },
+  {
+    "id": 2,
+    "type": 1,
+    "question": "What metabolites are associated with Isovaleric acidemia?",
+    "answer": "Creatinine, Eicosapentaenoic acid"
+  },
+  {
+    "id": 3,
+    "type": 1,
+    "question": "What metabolites are associated with Rhabdomyolysis?",
+    "answer": "Citric acid, Creatine, Dimethylamine"
+  },
+  {
+    "id": 4,
+    "type": 1,
+    "question": "What metabolites are associated with Attachment loss?",
+    "answer": "L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Malic acid, Azelaic acid, Sucrose, L-Proline, L-Lysine, Triethanolamine, Succinic acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, L-Threonine, Creatine, L-Arginine, L-Tyrosine, 1,5-Anhydrosorbitol"
+  },
+  {
+    "id": 5,
+    "type": 1,
+    "question": "What metabolites are associated with Iron deficiency?",
+    "answer": "Stearic acid"
+  },
+  {
+    "id": 6,
+    "type": 1,
+    "question": "What metabolites are associated with Mitochondrial complex I deficiency due to ACAD9 deficiency?",
+    "answer": "L-Lactic acid"
+  },
+  {
+    "id": 7,
+    "type": 1,
+    "question": "What metabolites are associated with Glucose transporter type 1 deficiency syndrome?",
+    "answer": "D-Glucose"
+  },
+  {
+    "id": 8,
+    "type": 1,
+    "question": "What metabolites are associated with Nonalcoholic fatty liver disease?",
+    "answer": "Acetaldehyde, Ethanol, Caproic acid, Phenol"
+  },
+  {
+    "id": 9,
+    "type": 1,
+    "question": "What metabolites are associated with Carbamoyl Phosphate Synthetase Deficiency?",
+    "answer": "Glycine, L-Glutamine, L-Lysine"
+  },
+  {
+    "id": 10,
+    "type": 1,
+    "question": "What metabolites are associated with Donohue Syndrome?",
+    "answer": "D-Glucose"
+  },
+  {
+    "id": 11,
+    "type": 1,
+    "question": "What metabolites are associated with Propionic acidemia?",
+    "answer": "Citric acid, Glycine, L-Glutamine, L-Histidine, L-Lactic acid, L-Lysine, Creatinine, L-Arginine"
+  },
+  {
+    "id": 12,
+    "type": 1,
+    "question": "What metabolites are associated with Medium Chain Acyl-CoA Dehydrogenase Deficiency?",
+    "answer": "Caprylic acid, Caproic acid"
+  },
+  {
+    "id": 13,
+    "type": 1,
+    "question": "What metabolites are associated with Ovarian cancer?",
+    "answer": "L-Tryptophan"
+  },
+  {
+    "id": 14,
+    "type": 1,
+    "question": "What metabolites are associated with Xanthinuria type II?",
+    "answer": "Xanthine"
+  },
+  {
+    "id": 15,
+    "type": 1,
+    "question": "What metabolites are associated with Mitochondrial trifunctional protein deficiency?",
+    "answer": "D-Glucose, L-Lactic acid"
+  },
+  {
+    "id": 16,
+    "type": 1,
+    "question": "What metabolites are associated with Phosphoenolpyruvate Carboxykinase Deficiency 1, Cytosolic?",
+    "answer": "L-Glutamine, Citrulline, D-Glucose, L-Lactic acid, L-Arginine"
+  },
+  {
+    "id": 17,
+    "type": 1,
+    "question": "What metabolites are associated with Schizophrenia?",
+    "answer": "Palmitic acid, L-Leucine, L-Valine, L-Isoleucine, L-Phenylalanine, Glycolic acid, Citrulline, Glycerol, Malic acid, Glycine, L-Glutamic acid, Benzoic acid, D-Glucose, Glyceric acid, Stearic acid, L-Lysine, Creatinine, Pyruvic acid, Citric acid, Pelargonic acid, L-Tryptophan, myo-Inositol, L-Lactic acid, L-Aspartic acid, L-Threonine, Creatine, Pyroglutamic acid, L-Alanine, L-Arginine, L-Tyrosine, L-Asparagine, L-Glutamine, Pentadecanoic acid, 2-Hydroxybutyric acid, L-Histidine, L-Methionine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 18,
+    "type": 1,
+    "question": "What metabolites are associated with Myoclonic epilepsy and ragged red fiber disease?",
+    "answer": "L-Lactic acid"
+  },
+  {
+    "id": 19,
+    "type": 1,
+    "question": "What metabolites are associated with Obesity?",
+    "answer": "Glycine, L-Proline, L-Tyrosine, L-Glutamine, L-Valine, L-Tryptophan, L-Phenylalanine, L-Glutamic acid, L-Histidine, L-Methionine, Ornithine, L-Threonine, L-Serine, L-Arginine"
+  },
+  {
+    "id": 20,
+    "type": 1,
+    "question": "What metabolites are associated with Epilepsy, early-onset, vitamin B6-dependent?",
+    "answer": "Glycine, L-Alanine, L-Leucine"
+  },
+  {
+    "id": 21,
+    "type": 1,
+    "question": "What metabolites are associated with 3-Hydroxy-3-Methylglutaryl-CoA Synthase Deficiency?",
+    "answer": "D-Glucose, L-Lactic acid, Pyruvic acid"
+  },
+  {
+    "id": 22,
+    "type": 1,
+    "question": "What metabolites are associated with Molybdenium co-factor deficiency?",
+    "answer": "Xanthine"
+  },
+  {
+    "id": 23,
+    "type": 1,
+    "question": "What metabolites are associated with Diethyl tartrate?",
+    "answer": "Metabolite_867"
+  },
+  {
+    "id": 24,
+    "type": 1,
+    "question": "What metabolites are associated with Hypoglycemia, familial neonatal?",
+    "answer": "D-Glucose"
+  },
+  {
+    "id": 25,
+    "type": 1,
+    "question": "What metabolites are associated with Alzheimer's disease?",
+    "answer": "L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Malic acid, Prolylhydroxyproline, Glycine, L-Proline, L-Glutamic acid, D-Glucose, L-Lysine, Creatinine, Pyruvic acid, Citric acid, Succinic acid, L-Tryptophan, myo-Inositol, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, Fumaric acid, L-Alanine, L-Arginine, L-Cysteine, L-Tyrosine, L-Asparagine, L-Glutamine, 1,5-Anhydrosorbitol, 2-Hydroxybutyric acid, L-Histidine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 26,
+    "type": 1,
+    "question": "What metabolites are associated with Nicotinamide Adenine Dinucleotide Deficiency?",
+    "answer": "L-Tryptophan"
+  },
+  {
+    "id": 27,
+    "type": 1,
+    "question": "What metabolites are associated with Supragingival Calculus?",
+    "answer": "Pyroglutamic acid, L-Lysine"
+  },
+  {
+    "id": 28,
+    "type": 1,
+    "question": "What metabolites are associated with Hyperglycinemia, lactic acidosis, and seizures?",
+    "answer": "Glycine, L-Lactic acid"
+  },
+  {
+    "id": 29,
+    "type": 1,
+    "question": "What metabolites are associated with Supragingival Plaque?",
+    "answer": "Urea, Phosphate"
+  },
+  {
+    "id": 30,
+    "type": 1,
+    "question": "What metabolites are associated with Perillyl alcohol administration for cancer treatment?",
+    "answer": "Urea, Palmitic acid, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, L-Valine, Citrulline, Caproic acid, Glycine, L-Proline, L-Glutamic acid, Benzoic acid, Stearic acid, L-Lysine, L-Tryptophan, Capric acid, L-Aspartic acid, Choline, L-Threonine, L-Alanine, L-Tyrosine, L-Glutamine, L-Histidine, Caprylic acid, Ornithine, L-Serine"
+  },
+  {
+    "id": 31,
+    "type": 1,
+    "question": "What metabolites are associated with Glycolic aciduria?",
+    "answer": "Glycolic acid, Oxalic acid"
+  },
+  {
+    "id": 32,
+    "type": 1,
+    "question": "What metabolites are associated with Metastatic melanoma?",
+    "answer": "Capric acid, Dodecanoic acid, Benzoic acid, Sulfate"
+  },
+  {
+    "id": 33,
+    "type": 1,
+    "question": "What metabolites are associated with D-Lactic Acidosis?",
+    "answer": "L-Lactic acid"
+  },
+  {
+    "id": 34,
+    "type": 1,
+    "question": "What metabolites are associated with Bartter Syndrome, Type 5, Antenatal, Transient?",
+    "answer": "Chloride ion"
+  },
+  {
+    "id": 35,
+    "type": 1,
+    "question": "What metabolites are associated with Partial lipodystrophy?",
+    "answer": "Creatinine, D-Glucose"
+  },
+  {
+    "id": 36,
+    "type": 1,
+    "question": "What metabolites are associated with Argininosuccinic aciduria?",
+    "answer": "Citric acid, Glycine, Citrulline, L-Histidine, L-Arginine"
+  },
+  {
+    "id": 37,
+    "type": 1,
+    "question": "What metabolites are associated with Essential hypertension?",
+    "answer": "Eicosapentaenoic acid"
+  },
+  {
+    "id": 38,
+    "type": 1,
+    "question": "What metabolites are associated with Hartnup disease?",
+    "answer": "L-Tryptophan"
+  },
+  {
+    "id": 39,
+    "type": 1,
+    "question": "What metabolites are associated with GRACILE syndrome?",
+    "answer": "L-Lactic acid, Pyruvic acid"
+  },
+  {
+    "id": 40,
+    "type": 1,
+    "question": "What metabolites are associated with Lipodystrophy, Congenital Generalized?",
+    "answer": "Creatinine, D-Glucose"
+  },
+  {
+    "id": 41,
+    "type": 1,
+    "question": "What metabolites are associated with Renal tubular acidosis, distal, RTA type 1?",
+    "answer": "Chloride ion"
+  },
+  {
+    "id": 42,
+    "type": 1,
+    "question": "What metabolites are associated with Hypophosphatasia?",
+    "answer": "Phosphate"
+  },
+  {
+    "id": 43,
+    "type": 1,
+    "question": "What metabolites are associated with Tyrosinemia?",
+    "answer": "L-Tyrosine, L-Methionine"
+  },
+  {
+    "id": 44,
+    "type": 1,
+    "question": "What metabolites are associated with Combined oxidative phosphorylation deficiency 14?",
+    "answer": "L-Lactic acid"
+  },
+  {
+    "id": 45,
+    "type": 1,
+    "question": "What metabolites are associated with Pterin-4a carbinolamine dehydratase deficiency?",
+    "answer": "L-Phenylalanine"
+  },
+  {
+    "id": 46,
+    "type": 1,
+    "question": "What metabolites are associated with Frontotemporal dementia?",
+    "answer": "L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Malic acid, Glycine, L-Proline, L-Lysine, Creatinine, Pyruvic acid, Citric acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, L-Alanine, L-Arginine, L-Tyrosine, L-Asparagine, L-Glutamine, 2-Hydroxybutyric acid, L-Histidine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 47,
+    "type": 1,
+    "question": "What metabolites are associated with Mitochondrial Myopathy, Infantile, Transient?",
+    "answer": "L-Lactic acid"
+  },
+  {
+    "id": 48,
+    "type": 1,
+    "question": "What metabolites are associated with Amish lethal microcephaly?",
+    "answer": "Citric acid, L-Lactic acid, Fumaric acid, cis-Aconitic acid, L-Alanine"
+  },
+  {
+    "id": 49,
+    "type": 1,
+    "question": "What metabolites are associated with Peritoneal dialysis?",
+    "answer": "D-Maltose"
+  },
+  {
+    "id": 50,
+    "type": 1,
+    "question": "What metabolites are associated with Degenerative disc disease?",
+    "answer": "Xanthine"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": 251,
+    "type": 6,
+    "question": "Given abnormal L-2-Hydroxypropanoic acid concentration in Bile, what additional compounds should be tested when suspecting Attachment loss?",
+    "answer": "L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Malic acid, Azelaic acid, Sucrose, L-Proline, L-Lysine, Triethanolamine, Succinic acid, L-Tryptophan, L-Aspartic acid, L-Threonine, Creatine, L-Arginine, L-Tyrosine, 1,5-Anhydrosorbitol"
+  },
+  {
+    "id": 252,
+    "type": 6,
+    "question": "Given abnormal Inositol concentration in Blood, what additional compounds should be tested when suspecting Cachexia?",
+    "answer": "L-Tyrosine, L-Valine, L-Tryptophan"
+  },
+  {
+    "id": 253,
+    "type": 6,
+    "question": "Given abnormal 2-Aminosuccinamate concentration in Blood, what additional compounds should be tested when suspecting Frontotemporal dementia?",
+    "answer": "L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Malic acid, Glycine, L-Proline, L-Lysine, Creatinine, Pyruvic acid, Citric acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, L-Alanine, L-Arginine, L-Tyrosine, L-Glutamine, 2-Hydroxybutyric acid, L-Histidine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 254,
+    "type": 6,
+    "question": "Given abnormal Kreatinin concentration in Blood, what additional compounds should be tested when suspecting Hyperoxalemia?",
+    "answer": "Citric acid"
+  },
+  {
+    "id": 255,
+    "type": 6,
+    "question": "Given abnormal (-)-Proline concentration in Blood, what additional compounds should be tested when suspecting Autism?",
+    "answer": "L-Valine, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Caproic acid, Glycine, L-Glutamic acid, Ethanol, L-Lysine, L-Tryptophan, 2-Ethylhexanoic acid, L-Threonine, L-Alanine, L-Arginine, L-Cysteine, L-Tyrosine, L-Histidine, Caprylic acid, L-Methionine, Ornithine, L-Serine"
+  },
+  {
+    "id": 256,
+    "type": 6,
+    "question": "Given abnormal Ratio-tryptophan concentration in Blood, what additional compounds should be tested when suspecting Ulcerative colitis?",
+    "answer": "L-Valine, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Xanthine, Glycerol, Caproic acid, Sucrose, Glycine, L-Proline, L-Glutamic acid, D-Glucose, Ethanol, Glyceric acid, L-Lysine, Creatinine, Acetaldehyde, Citric acid, Pelargonic acid, Succinic acid, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, 2-Ethylhexanoic acid, Creatine, Pyroglutamic acid, L-Alanine, L-Arginine, Methylamine, L-Tyrosine, L-Asparagine, L-Glutamine, L-Histidine, Caprylic acid, L-Methionine, Ornithine, L-Serine"
+  },
+  {
+    "id": 257,
+    "type": 6,
+    "question": "Given abnormal (S)-2-Pyrrolidinecarboxylic acid concentration in Blood, what additional compounds should be tested when suspecting Celiac disease?",
+    "answer": "L-Asparagine, Phenol, L-Tryptophan, L-Histidine, Ethanol, Caproic acid, L-Methionine"
+  },
+  {
+    "id": 258,
+    "type": 6,
+    "question": "Given abnormal S-Methionine concentration in Blood, what additional compounds should be tested when suspecting Crohn's disease?",
+    "answer": "L-Valine, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Xanthine, Glycerol, Caproic acid, Sucrose, Glycine, L-Proline, L-Glutamic acid, Ethanol, Glyceric acid, Stearic acid, L-Lysine, Creatinine, Acetaldehyde, Citric acid, Pelargonic acid, Succinic acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, L-Alanine, L-Arginine, Methylamine, L-Tyrosine, L-Asparagine, L-Glutamine, Pentadecanoic acid, L-Histidine, Caprylic acid, Ornithine, L-Serine"
+  },
+  {
+    "id": 259,
+    "type": 6,
+    "question": "Given abnormal L-Lys concentration in Blood, what additional compounds should be tested when suspecting Refractory localization-related epilepsy?",
+    "answer": "L-Serine, Glycine"
+  },
+  {
+    "id": 260,
+    "type": 6,
+    "question": "Given abnormal N-Methylmethanamine concentration in Blood, what additional compounds should be tested when suspecting Uremia?",
+    "answer": "Methylamine, Urea, L-Asparagine, Phenol, myo-Inositol, Xanthine, Ornithine, Creatinine, Creatine, Oxalic acid, L-Cysteine"
+  },
+  {
+    "id": 261,
+    "type": 6,
+    "question": "Given abnormal L-2-Amino-4methylthiobutyric acid concentration in Blood, what additional compounds should be tested when suspecting Obesity?",
+    "answer": "Glycine, L-Proline, L-Tyrosine, L-Glutamine, L-Valine, L-Tryptophan, L-Phenylalanine, L-Glutamic acid, L-Histidine, Ornithine, L-Threonine, L-Serine, L-Arginine"
+  },
+  {
+    "id": 262,
+    "type": 6,
+    "question": "Given abnormal Table sugar concentration in Feces, what additional compounds should be tested when suspecting Periodontal Probing Depth?",
+    "answer": "L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Malic acid, Azelaic acid, L-Proline, L-Lysine, Triethanolamine, Succinic acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, L-Threonine, Creatine, L-Arginine, L-Tyrosine, 1,5-Anhydrosorbitol"
+  },
+  {
+    "id": 263,
+    "type": 6,
+    "question": "Given abnormal 1,4 Butanedioic acid concentration in Blood, what additional compounds should be tested when suspecting Canavan disease?",
+    "answer": "Creatinine, Citric acid, Xanthine"
+  },
+  {
+    "id": 264,
+    "type": 6,
+    "question": "Given abnormal Anhydrous citrate concentration in Blood, what additional compounds should be tested when suspecting Irritable bowel syndrome?",
+    "answer": "L-Valine, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Glycerol, Caproic acid, Glycine, L-Proline, L-Glutamic acid, D-Glucose, Ethanol, Glyceric acid, L-Lysine, Pyruvic acid, Succinic acid, L-Tryptophan, Formic acid, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, Fumaric acid, L-Alanine, Pyroglutamic acid, L-Arginine, L-Tyrosine, L-Glutamine, L-Methionine, L-Serine"
+  },
+  {
+    "id": 265,
+    "type": 6,
+    "question": "Given abnormal Chlorine gas concentration in Blood, what additional compounds should be tested when suspecting Hyperdibasic aminoaciduria I?",
+    "answer": "Ornithine, L-Arginine, L-Lysine"
+  },
+  {
+    "id": 266,
+    "type": 6,
+    "question": "Given abnormal N-[(3Α,5β,7α,12α)-3,7,12-trihydroxy-24-oxocholan-24-yl]glycine concentration in Blood, what additional compounds should be tested when suspecting Stomach cancer?",
+    "answer": "Creatinine, Threonic acid, Pyruvic acid, Azelaic acid"
+  },
+  {
+    "id": 267,
+    "type": 6,
+    "question": "Given abnormal Unigen concentration in Blood, what additional compounds should be tested when suspecting Autism?",
+    "answer": "L-Valine, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Caproic acid, Glycine, L-Proline, Ethanol, L-Lysine, L-Tryptophan, 2-Ethylhexanoic acid, L-Threonine, L-Alanine, L-Arginine, L-Cysteine, L-Tyrosine, L-Histidine, Caprylic acid, L-Methionine, Ornithine, L-Serine"
+  },
+  {
+    "id": 268,
+    "type": 6,
+    "question": "Given abnormal N-(Aminoiminomethyl)-N-methyl-glycine concentration in Blood, what additional compounds should be tested when suspecting Irritable bowel syndrome?",
+    "answer": "L-Valine, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Glycerol, Caproic acid, Glycine, L-Proline, L-Glutamic acid, D-Glucose, Ethanol, Glyceric acid, L-Lysine, Pyruvic acid, Citric acid, Succinic acid, L-Tryptophan, Formic acid, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Fumaric acid, L-Alanine, Pyroglutamic acid, L-Arginine, L-Tyrosine, L-Glutamine, L-Methionine, L-Serine"
+  },
+  {
+    "id": 269,
+    "type": 6,
+    "question": "Given abnormal (2S)-2-Amino-5-guanidinopentanoic acid concentration in Blood, what additional compounds should be tested when suspecting Maple syrup urine disease?",
+    "answer": "Citric acid, Glycine, L-Glutamine, L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, L-Histidine, Creatinine"
+  },
+  {
+    "id": 270,
+    "type": 6,
+    "question": "Given abnormal Monohydroxy benzene concentration in Blood, what additional compounds should be tested when suspecting Celiac disease?",
+    "answer": "L-Proline, L-Asparagine, L-Tryptophan, L-Histidine, Ethanol, Caproic acid, L-Methionine"
+  },
+  {
+    "id": 271,
+    "type": 6,
+    "question": "Given abnormal DL-Citrulline concentration in Blood, what additional compounds should be tested when suspecting Pearson Syndrome?",
+    "answer": "Pyruvic acid, L-Lactic acid, Ornithine, L-Alanine, L-Arginine"
+  },
+  {
+    "id": 272,
+    "type": 6,
+    "question": "Given abnormal Hgly concentration in Blood, what additional compounds should be tested when suspecting Sarcosinemia?",
+    "answer": "L-Serine"
+  },
+  {
+    "id": 273,
+    "type": 6,
+    "question": "Given abnormal L-a-Pyrrolidinecarboxylic acid concentration in Blood, what additional compounds should be tested when suspecting Late-onset preeclampsia?",
+    "answer": "L-Valine, L-Leucine, L-Phenylalanine, Propylene glycol, Glycerol, Glycine, Ethanol, D-Glucose, Creatinine, Pyruvic acid, Citric acid, Formic acid, L-Lactic acid, L-Threonine, Creatine, L-Alanine, L-Arginine, L-Tyrosine, Dimethylamine, L-Asparagine, L-Glutamine, 2-Hydroxybutyric acid, L-Methionine, Ornithine, L-Serine"
+  },
+  {
+    "id": 274,
+    "type": 6,
+    "question": "Given abnormal D-Ureidonorvaline concentration in Blood, what additional compounds should be tested when suspecting Lewy body disease?",
+    "answer": "L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Malic acid, Glycine, L-Proline, L-Lysine, Creatinine, Pyruvic acid, Citric acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, L-Alanine, L-Arginine, L-Tyrosine, L-Asparagine, L-Glutamine, 2-Hydroxybutyric acid, L-Histidine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 275,
+    "type": 6,
+    "question": "Given abnormal (S)-alpha-Amino-4-hydroxy-benzenepropanoic acid concentration in Blood, what additional compounds should be tested when suspecting Schizophrenia?",
+    "answer": "Palmitic acid, L-Leucine, L-Valine, L-Isoleucine, L-Phenylalanine, Glycolic acid, Citrulline, Glycerol, Malic acid, Glycine, L-Glutamic acid, Benzoic acid, D-Glucose, Glyceric acid, Stearic acid, L-Lysine, Creatinine, Pyruvic acid, Citric acid, Pelargonic acid, L-Tryptophan, myo-Inositol, L-Lactic acid, L-Aspartic acid, L-Threonine, Creatine, Pyroglutamic acid, L-Alanine, L-Arginine, L-Asparagine, L-Glutamine, Pentadecanoic acid, 2-Hydroxybutyric acid, L-Histidine, L-Methionine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 276,
+    "type": 6,
+    "question": "Given abnormal 6-Amino-aminutrin concentration in Blood, what additional compounds should be tested when suspecting Hyperlysinemia I, familial?",
+    "answer": "L-Arginine, Ornithine"
+  },
+  {
+    "id": 277,
+    "type": 6,
+    "question": "Given abnormal Suby g concentration in Blood, what additional compounds should be tested when suspecting Colorectal cancer?",
+    "answer": "Urea, Palmitic acid, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Glycolic acid, Xanthine, 4-Hydroxybenzoic acid, L-Valine, Citrulline, Propylene glycol, Glycerol, Malic acid, Caproic acid, Azelaic acid, Sucrose, Glycine, L-Proline, L-Sorbose, MG(16:0/0:0/0:0), L-Glutamic acid, Benzoic acid, D-Glucose, Glyceric acid, Threonic acid, Stearic acid, L-Lysine, Creatinine, Glycyl-glycine, Pyruvic acid, MG(18:0/0:0/0:0), Pelargonic acid, Succinic acid, L-Tryptophan, myo-Inositol, Capric acid, Eicosapentaenoic acid, Squalene, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Urocanic acid, Creatine, 2-Ethylhexanoic acid, Fumaric acid, L-Alanine, Pyroglutamic acid, L-Arginine, L-Cysteine, Methylparaben, L-Tyrosine, L-Asparagine, L-Glutamine, Pentadecanoic acid, Phosphate, D-Maltose, 2-Hydroxybutyric acid, L-Histidine, Caprylic acid, L-Methionine, Ornithine, L-Serine, Dodecanoic acid"
+  },
+  {
+    "id": 278,
+    "type": 6,
+    "question": "Given abnormal 2-Aminosuccinic acid concentration in Blood, what additional compounds should be tested when suspecting Colorectal cancer?",
+    "answer": "Urea, Palmitic acid, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Glycolic acid, Xanthine, 4-Hydroxybenzoic acid, L-Valine, Citrulline, Propylene glycol, Glycerol, Malic acid, Caproic acid, Azelaic acid, Sucrose, Glycine, L-Proline, L-Sorbose, MG(16:0/0:0/0:0), L-Glutamic acid, Benzoic acid, D-Glucose, Glyceric acid, Threonic acid, Stearic acid, L-Lysine, Creatinine, Glycyl-glycine, Pyruvic acid, Citric acid, Pelargonic acid, Succinic acid, MG(18:0/0:0/0:0), L-Tryptophan, myo-Inositol, Capric acid, Eicosapentaenoic acid, Squalene, L-Lactic acid, 2-Ethylhexanoic acid, Choline, L-Threonine, Urocanic acid, Creatine, Fumaric acid, L-Alanine, Pyroglutamic acid, L-Arginine, L-Cysteine, Methylparaben, L-Tyrosine, L-Asparagine, L-Glutamine, Pentadecanoic acid, Phosphate, D-Maltose, 2-Hydroxybutyric acid, L-Histidine, Caprylic acid, L-Methionine, Ornithine, L-Serine, Dodecanoic acid"
+  },
+  {
+    "id": 279,
+    "type": 6,
+    "question": "Given abnormal alpha-Amino-gamma-methylmercaptobutyric acid concentration in Blood, what additional compounds should be tested when suspecting Epilepsy?",
+    "answer": "L-Tyrosine, L-Asparagine, L-Glutamine, L-Valine, L-Leucine, L-Tryptophan, L-Isoleucine, L-Phenylalanine, Citrulline, L-Glutamic acid, L-Histidine, L-Aspartic acid, L-Threonine, L-Alanine"
+  },
+  {
+    "id": 280,
+    "type": 6,
+    "question": "Given abnormal beta-D-Glucose concentration in Blood, what additional compounds should be tested when suspecting 3-Methyl-crotonyl-glycinuria?",
+    "answer": "Creatinine, Glycine, Xanthine, Pyruvic acid"
+  },
+  {
+    "id": 281,
+    "type": 6,
+    "question": "Given abnormal H-Lys-OH concentration in Blood, what additional compounds should be tested when suspecting Citrullinemia type II, neonatal-onset?",
+    "answer": "L-Tyrosine, Citrulline, L-Methionine, L-Threonine, L-Arginine"
+  },
+  {
+    "id": 282,
+    "type": 6,
+    "question": "Given abnormal Prolinum concentration in Blood, what additional compounds should be tested when suspecting Pyruvate carboxylase deficiency?",
+    "answer": "L-Lactic acid, L-Alanine, L-Lysine"
+  },
+  {
+    "id": 283,
+    "type": 6,
+    "question": "Given abnormal L-(-)-Proline concentration in Blood, what additional compounds should be tested when suspecting Lewy body disease?",
+    "answer": "L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Malic acid, Glycine, L-Lysine, Creatinine, Pyruvic acid, Citric acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, L-Alanine, L-Arginine, L-Tyrosine, L-Asparagine, L-Glutamine, 2-Hydroxybutyric acid, L-Histidine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 284,
+    "type": 6,
+    "question": "Given abnormal delta-(+)-Maltose concentration in Feces, what additional compounds should be tested when suspecting Eosinophilic esophagitis?",
+    "answer": "Urea, Palmitic acid, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Glycolic acid, Xanthine, 4-Hydroxybenzoic acid, L-Valine, Citrulline, Propylene glycol, Glycerol, Malic acid, Azelaic acid, Sucrose, Glycine, L-Proline, L-Glutamic acid, Benzoic acid, Ethanol, D-Glucose, Glyceric acid, Threonic acid, Stearic acid, L-Lysine, Pyruvic acid, Citric acid, Succinic acid, L-Tryptophan, myo-Inositol, Capric acid, Formic acid, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Urocanic acid, Creatine, Fumaric acid, L-Alanine, Pyroglutamic acid, L-Arginine, L-Cysteine, Methylamine, L-Tyrosine, Dimethylamine, L-Asparagine, L-Glutamine, 2-Hydroxybutyric acid, L-Histidine, L-Methionine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 285,
+    "type": 6,
+    "question": "Given abnormal Sulfate salt, creatinine concentration in Blood, what additional compounds should be tested when suspecting Lewy body disease?",
+    "answer": "L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Malic acid, Glycine, L-Proline, L-Lysine, Pyruvic acid, Citric acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, L-Alanine, L-Arginine, L-Tyrosine, L-Asparagine, L-Glutamine, 2-Hydroxybutyric acid, L-Histidine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 286,
+    "type": 6,
+    "question": "Given abnormal Purine-2(3H),6(1H)-dione concentration in Blood, what additional compounds should be tested when suspecting Canavan disease?",
+    "answer": "Creatinine, Citric acid, Succinic acid"
+  },
+  {
+    "id": 287,
+    "type": 6,
+    "question": "Given abnormal L-(-)-Histidine concentration in Blood, what additional compounds should be tested when suspecting Crohn's disease?",
+    "answer": "L-Valine, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Xanthine, Glycerol, Caproic acid, Sucrose, Glycine, L-Proline, L-Glutamic acid, Ethanol, Glyceric acid, Stearic acid, L-Lysine, Creatinine, Acetaldehyde, Citric acid, Pelargonic acid, Succinic acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, L-Alanine, L-Arginine, Methylamine, L-Tyrosine, L-Asparagine, L-Glutamine, Pentadecanoic acid, Caprylic acid, L-Methionine, Ornithine, L-Serine"
+  },
+  {
+    "id": 288,
+    "type": 6,
+    "question": "Given abnormal Glucose, (DL)-isomer concentration in Blood, what additional compounds should be tested when suspecting Mitochondrial trifunctional protein deficiency?",
+    "answer": "L-Lactic acid"
+  },
+  {
+    "id": 289,
+    "type": 6,
+    "question": "Given abnormal L-Α-alanine concentration in Blood, what additional compounds should be tested when suspecting Lewy body disease?",
+    "answer": "L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Malic acid, Glycine, L-Proline, L-Lysine, Creatinine, Pyruvic acid, Citric acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, L-Arginine, L-Tyrosine, L-Asparagine, L-Glutamine, 2-Hydroxybutyric acid, L-Histidine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 290,
+    "type": 6,
+    "question": "Given abnormal trans-Butenedioic acid concentration in Feces, what additional compounds should be tested when suspecting Colorectal cancer?",
+    "answer": "Urea, Palmitic acid, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Glycolic acid, Xanthine, 4-Hydroxybenzoic acid, L-Valine, Citrulline, Propylene glycol, Glycerol, Malic acid, Caproic acid, Azelaic acid, Sucrose, Glycine, L-Proline, L-Sorbose, MG(16:0/0:0/0:0), L-Glutamic acid, Benzoic acid, D-Glucose, Glyceric acid, Threonic acid, Stearic acid, L-Lysine, Creatinine, Glycyl-glycine, Pyruvic acid, Citric acid, Pelargonic acid, Succinic acid, MG(18:0/0:0/0:0), L-Tryptophan, myo-Inositol, Capric acid, Eicosapentaenoic acid, Squalene, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Urocanic acid, Creatine, 2-Ethylhexanoic acid, Pyroglutamic acid, L-Alanine, L-Arginine, Methylparaben, L-Cysteine, L-Tyrosine, L-Asparagine, L-Glutamine, Pentadecanoic acid, Phosphate, D-Maltose, 2-Hydroxybutyric acid, L-Histidine, Caprylic acid, L-Methionine, Ornithine, L-Serine, Dodecanoic acid"
+  },
+  {
+    "id": 291,
+    "type": 6,
+    "question": "Given abnormal (2S)-2-Amino-4-(methylsulphanyl)butanoic acid concentration in Blood, what additional compounds should be tested when suspecting Irritable bowel syndrome?",
+    "answer": "L-Valine, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Glycerol, Caproic acid, Glycine, L-Proline, L-Glutamic acid, D-Glucose, Ethanol, Glyceric acid, L-Lysine, Pyruvic acid, Citric acid, Succinic acid, L-Tryptophan, Formic acid, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, Fumaric acid, L-Alanine, Pyroglutamic acid, L-Arginine, L-Tyrosine, L-Glutamine, L-Serine"
+  },
+  {
+    "id": 292,
+    "type": 6,
+    "question": "Given abnormal L-alpha-Amino-beta-methylbutyrate concentration in Blood, what additional compounds should be tested when suspecting Ulcerative colitis?",
+    "answer": "Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Xanthine, Glycerol, Caproic acid, Sucrose, Glycine, L-Proline, L-Glutamic acid, D-Glucose, Ethanol, Glyceric acid, L-Lysine, Creatinine, Acetaldehyde, Citric acid, Pelargonic acid, Succinic acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, 2-Ethylhexanoic acid, Creatine, Pyroglutamic acid, L-Alanine, L-Arginine, Methylamine, L-Tyrosine, L-Asparagine, L-Glutamine, L-Histidine, Caprylic acid, L-Methionine, Ornithine, L-Serine"
+  },
+  {
+    "id": 293,
+    "type": 6,
+    "question": "Given abnormal (S)-(-)-gamma-Butyrolactam-gamma-carboxylate concentration in Blood, what additional compounds should be tested when suspecting Colorectal cancer?",
+    "answer": "Urea, Palmitic acid, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Glycolic acid, Xanthine, 4-Hydroxybenzoic acid, L-Valine, Citrulline, Propylene glycol, Glycerol, Malic acid, Caproic acid, Azelaic acid, Sucrose, Glycine, L-Proline, L-Sorbose, MG(16:0/0:0/0:0), L-Glutamic acid, Benzoic acid, D-Glucose, Glyceric acid, Threonic acid, Stearic acid, L-Lysine, Creatinine, Glycyl-glycine, Pyruvic acid, Citric acid, Pelargonic acid, Succinic acid, MG(18:0/0:0/0:0), L-Tryptophan, myo-Inositol, Capric acid, Eicosapentaenoic acid, Squalene, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Urocanic acid, Creatine, 2-Ethylhexanoic acid, Fumaric acid, L-Alanine, L-Arginine, Methylparaben, L-Cysteine, L-Tyrosine, L-Asparagine, L-Glutamine, Pentadecanoic acid, Phosphate, D-Maltose, 2-Hydroxybutyric acid, L-Histidine, Caprylic acid, L-Methionine, Ornithine, L-Serine, Dodecanoic acid"
+  },
+  {
+    "id": 294,
+    "type": 6,
+    "question": "Given abnormal L-Asparagin concentration in Blood, what additional compounds should be tested when suspecting Crohn's disease?",
+    "answer": "L-Valine, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Xanthine, Glycerol, Caproic acid, Sucrose, Glycine, L-Proline, L-Glutamic acid, Ethanol, Glyceric acid, Stearic acid, L-Lysine, Creatinine, Acetaldehyde, Citric acid, Pelargonic acid, Succinic acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, L-Alanine, L-Arginine, Methylamine, L-Tyrosine, L-Glutamine, Pentadecanoic acid, L-Histidine, Caprylic acid, L-Methionine, Ornithine, L-Serine"
+  },
+  {
+    "id": 295,
+    "type": 6,
+    "question": "Given abnormal N5-(Aminoiminomethyl)-L-ornithine concentration in Blood, what additional compounds should be tested when suspecting Ulcerative colitis?",
+    "answer": "L-Valine, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Xanthine, Glycerol, Caproic acid, Sucrose, Glycine, L-Proline, L-Glutamic acid, D-Glucose, Ethanol, Glyceric acid, L-Lysine, Creatinine, Acetaldehyde, Citric acid, Pelargonic acid, Succinic acid, L-Tryptophan, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, 2-Ethylhexanoic acid, Creatine, Pyroglutamic acid, L-Alanine, Methylamine, L-Tyrosine, L-Asparagine, L-Glutamine, L-Histidine, Caprylic acid, L-Methionine, Ornithine, L-Serine"
+  },
+  {
+    "id": 296,
+    "type": 6,
+    "question": "Given abnormal Chloride, choline concentration in Blood, what additional compounds should be tested when suspecting Alzheimer's disease?",
+    "answer": "L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Citrulline, Malic acid, Prolylhydroxyproline, Glycine, L-Proline, L-Glutamic acid, D-Glucose, L-Lysine, Creatinine, Pyruvic acid, Citric acid, Succinic acid, L-Tryptophan, myo-Inositol, L-Lactic acid, L-Aspartic acid, L-Threonine, Creatine, Fumaric acid, L-Alanine, L-Arginine, L-Cysteine, L-Tyrosine, L-Asparagine, L-Glutamine, 1,5-Anhydrosorbitol, 2-Hydroxybutyric acid, L-Histidine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 297,
+    "type": 6,
+    "question": "Given abnormal a,b-Hydroxypropionate concentration in Blood, what additional compounds should be tested when suspecting Irritable bowel syndrome?",
+    "answer": "L-Valine, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Glycerol, Caproic acid, Glycine, L-Proline, L-Glutamic acid, D-Glucose, Ethanol, L-Lysine, Pyruvic acid, Citric acid, Succinic acid, L-Tryptophan, Formic acid, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Creatine, Fumaric acid, L-Alanine, Pyroglutamic acid, L-Arginine, L-Tyrosine, L-Glutamine, L-Methionine, L-Serine"
+  },
+  {
+    "id": 298,
+    "type": 6,
+    "question": "Given abnormal Zinc stearate concentration in Blood, what additional compounds should be tested when suspecting Eosinophilic esophagitis?",
+    "answer": "Urea, Palmitic acid, Phenol, L-Leucine, L-Isoleucine, L-Phenylalanine, Glycolic acid, Xanthine, 4-Hydroxybenzoic acid, L-Valine, Citrulline, Propylene glycol, Glycerol, Malic acid, Azelaic acid, Sucrose, Glycine, L-Proline, L-Glutamic acid, Benzoic acid, Ethanol, D-Glucose, Glyceric acid, Threonic acid, L-Lysine, Pyruvic acid, Citric acid, Succinic acid, L-Tryptophan, myo-Inositol, Capric acid, Formic acid, L-Lactic acid, L-Aspartic acid, Choline, L-Threonine, Urocanic acid, Creatine, Fumaric acid, L-Alanine, Pyroglutamic acid, L-Arginine, L-Cysteine, Methylamine, L-Tyrosine, Dimethylamine, L-Asparagine, L-Glutamine, D-Maltose, 2-Hydroxybutyric acid, L-Histidine, L-Methionine, Ornithine, L-Serine, cis-Aconitic acid"
+  },
+  {
+    "id": 299,
+    "type": 6,
+    "question": "Given abnormal Amino-4-imidazoleproprionic acid concentration in Blood, what additional compounds should be tested when suspecting Maple syrup urine disease?",
+    "answer": "Citric acid, Glycine, L-Glutamine, L-Valine, L-Leucine, L-Isoleucine, L-Phenylalanine, Creatinine, L-Arginine"
+  },
+  {
+    "id": 300,
+    "type": 6,
+    "question": "Given abnormal L-Lactic acid concentration in Blood, what additional compounds should be tested when suspecting Fructose-1,6-diphosphatase deficiency?",
+    "answer": "D-Glucose, Pyruvic acid"
+  }
+]

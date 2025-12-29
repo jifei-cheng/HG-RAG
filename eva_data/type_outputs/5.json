@@ -1,0 +1,302 @@
+[
+  {
+    "id": 201,
+    "type": 5,
+    "question": "In Not Specified, Newborn (0-30 days old), what disease might be indicated by (S)-2-Amino-5-[(aminoiminomethyl)amino]-pentanoic acid concentration of 68-422 uM in Blood?",
+    "answer": "Argininemia"
+  },
+  {
+    "id": 202,
+    "type": 5,
+    "question": "In Not Specified, Newborn (0-30 days old), what disease might be indicated by Arginine hydrochloride concentration of 68-422 uM in Blood?",
+    "answer": "Pregnancy"
+  },
+  {
+    "id": 203,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by (S)-2-Amino-5-guanidinopentanoic acid concentration of 125.6 (37.3) uM in Blood?",
+    "answer": "Phosphoenolpyruvate Carboxykinase Deficiency 1, Cytosolic"
+  },
+  {
+    "id": 204,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by Citretten concentration of 80.2 +/- 44.9 uM in Blood?",
+    "answer": "Phenylketonuria"
+  },
+  {
+    "id": 205,
+    "type": 5,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by (S)-(-)-Pyrrolidine-2-carboxylate concentration of 197.2 +/- 71.5 uM in Blood?",
+    "answer": "Autism"
+  },
+  {
+    "id": 206,
+    "type": 5,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by L-3-Hydroxy-alanine concentration of 92.4 +/- 29.9 uM in Blood?",
+    "answer": "Schizophrenia"
+  },
+  {
+    "id": 207,
+    "type": 5,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by L-a-Amino-b-hydroxybutyrate concentration of 84.5 +/- 28.8 uM in Blood?",
+    "answer": "Lewy body disease"
+  },
+  {
+    "id": 208,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by Levoglutamide concentration of 150.4 (128.0) uM in Blood?",
+    "answer": "Perillyl alcohol administration for cancer treatment"
+  },
+  {
+    "id": 209,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal Ala concentration in Blood?",
+    "answer": "Temporomandibular joint disorder"
+  },
+  {
+    "id": 210,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal Azelainic acid concentration in Blood?",
+    "answer": "Eosinophilic esophagitis"
+  },
+  {
+    "id": 211,
+    "type": 5,
+    "question": "In Female, Children (1-13 years old), what disease might be indicated by L-a-Amino-g-methylmercaptobutyrate concentration of 100-800 uM in Blood?",
+    "answer": "Eosinophilic esophagitis"
+  },
+  {
+    "id": 212,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal beta-Hydroxytricarballylic acid concentration in Blood?",
+    "answer": "Propionic acidemia"
+  },
+  {
+    "id": 213,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by (S)-Α-amino-4-hydroxybenzenepropanoate concentration of 73.0 +/- 20.0 uM in Blood?",
+    "answer": "Colorectal cancer"
+  },
+  {
+    "id": 214,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by (S)-2-Hydroxypropionic acid concentration of >10 uM in Bile?",
+    "answer": "Eosinophilic esophagitis"
+  },
+  {
+    "id": 215,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by L-2-Amino-3-hydroxypropionate concentration of 135.3 (45.2) uM in Blood?",
+    "answer": "Frontotemporal dementia"
+  },
+  {
+    "id": 216,
+    "type": 5,
+    "question": "In Not Specified, Newborn (0-30 days old), what disease might be indicated by Arginine, L-isomer concentration of 68-422 uM in Blood?",
+    "answer": "Myopathy, lactic acidosis, and sideroblastic anemia 1"
+  },
+  {
+    "id": 217,
+    "type": 5,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by L-a-Amino-g-methylthiobutyrate concentration of 25.6 +/- 5.4 uM in Blood?",
+    "answer": "Ulcerative colitis"
+  },
+  {
+    "id": 218,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by Acide pyruvique concentration of 150 (120-170) uM in Blood?",
+    "answer": "Fumarase deficiency"
+  },
+  {
+    "id": 219,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by (S)-2,6-Diamino-hexanoic acid concentration of 128.2 +/- 55.3 uM in Blood?",
+    "answer": "Leukemia"
+  },
+  {
+    "id": 220,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by Glycollic acid concentration of 7.3 +/- 10.1 uM in Blood?",
+    "answer": "Glycolic aciduria"
+  },
+  {
+    "id": 221,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal Diglycine concentration in Feces?",
+    "answer": "Colorectal cancer"
+  },
+  {
+    "id": 222,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by (2S)-Α-2-amino-4-methylvalerate concentration of 74.8 +/- 34.3 uM in Blood?",
+    "answer": "Pregnancy"
+  },
+  {
+    "id": 223,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by DL Arginine acetate, monohydrate concentration of 132.7 (50.7) uM in Blood?",
+    "answer": "Tyrosinemia I"
+  },
+  {
+    "id": 224,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal L-Alanin concentration in Blood?",
+    "answer": "Gout"
+  },
+  {
+    "id": 225,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by 3,7-Dihydropurine-2,6-dione concentration of 2.2 +/- 0.3 uM in Blood?",
+    "answer": "Degenerative disc disease"
+  },
+  {
+    "id": 226,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by 2-Amino-5-guanidinovaleric acid concentration of 125.6 (37.3) uM in Blood?",
+    "answer": "Alzheimer's disease"
+  },
+  {
+    "id": 227,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by (S)-2-Amino-3-hydroxy-propanoate concentration of 135.3 (45.2) uM in Blood?",
+    "answer": "Pregnancy"
+  },
+  {
+    "id": 228,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by N-[(3alpha,5beta,7alpha,12alpha)-3,7,12-Trihydroxy-24-oxocholan-24-yl]glycine concentration of 34.7 +/- 26.0 uM in Blood?",
+    "answer": "Heart failure"
+  },
+  {
+    "id": 229,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by (2S)-2-Amino-4-carbamoylbutanoate concentration of 174.3 (216.4) uM in Blood?",
+    "answer": "Late-onset preeclampsia"
+  },
+  {
+    "id": 230,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by (2S)-a-2-Amino-4-methylvaleric acid concentration of 74.8 +/- 34.3 uM in Blood?",
+    "answer": "Lipoyltransferase 1 Deficiency"
+  },
+  {
+    "id": 231,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by (2S)-2,4-Diamino-4-oxobutanoic acid concentration of 25.6 (10.3) uM in Blood?",
+    "answer": "Leukemia"
+  },
+  {
+    "id": 232,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by Pyruvate concentration of 150 (120-170) uM in Blood?",
+    "answer": "Anoxia"
+  },
+  {
+    "id": 233,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by Jaysol S concentration of 63.7 +/- 54.1 uM in Blood?",
+    "answer": "Autism"
+  },
+  {
+    "id": 234,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by b-Phenyl-L-alanine concentration of 49.6 (47.1-52.1) uM in Blood?",
+    "answer": "Leukemia"
+  },
+  {
+    "id": 235,
+    "type": 5,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by (2S,3R)-2-Amino-3-hydroxybutyrate concentration of 84.5 +/- 28.8 uM in Blood?",
+    "answer": "Heart failure"
+  },
+  {
+    "id": 236,
+    "type": 5,
+    "question": "In Male, Children (1-13 years old), what disease might be indicated by β-D-Glucose concentration of 1000-4100 uM in Blood?",
+    "answer": "2-Methyl-3-hydroxybutyryl-CoA dehydrogenase deficiency"
+  },
+  {
+    "id": 237,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by Ornithine monohydrobromide, (L)-isomer concentration of 26.0 (10.8) uM in Blood?",
+    "answer": "Early preeclampsia"
+  },
+  {
+    "id": 238,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by (S)-2,5-Diamino-5-oxopentanoic acid concentration of 376.8 +/- 114.3 uM in Blood?",
+    "answer": "Glutamine deficiency, congenital"
+  },
+  {
+    "id": 239,
+    "type": 5,
+    "question": "In Not Specified, Adult (>18 years old), what disease might be indicated by Hydrogen phosphate concentration of 450 +/- 30 uM in Blood?",
+    "answer": "Hemodialysis"
+  },
+  {
+    "id": 240,
+    "type": 5,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by [R-(R*,s*)]-2-amino-3-hydroxybutanoate concentration of 73.8 +/- 29.5 uM in Blood?",
+    "answer": "Periodontal Probing Depth"
+  },
+  {
+    "id": 241,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by Sulfate salt, creatinine concentration of 48.0 (11.9) uM in Blood?",
+    "answer": "Isovaleric acidemia"
+  },
+  {
+    "id": 242,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by Ammonium lactate concentration of 1172.1 (683.4) uM in Blood?",
+    "answer": "GRACILE syndrome"
+  },
+  {
+    "id": 243,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal Benzenepropanoate concentration in Blood?",
+    "answer": "Periodontal disease"
+  },
+  {
+    "id": 244,
+    "type": 5,
+    "question": "In Both, Children (1-13 years old), what disease might be indicated by M concentration of 29.5 +/- 7.5 uM in Blood?",
+    "answer": "Tyrosinemia"
+  },
+  {
+    "id": 245,
+    "type": 5,
+    "question": "In Both, Adolescent (13-18 years old), what disease might be indicated by 1,5-ANHYDROSORBITOL concentration of 30.0 (9.7 - 66.4) uM in Blood?",
+    "answer": "Attachment loss"
+  },
+  {
+    "id": 246,
+    "type": 5,
+    "question": "In Both, Adult (>18 years old), what disease might be indicated by abnormal (-)-L-Malic acid concentration in Blood?",
+    "answer": "Missing teeth"
+  },
+  {
+    "id": 247,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by alpha-Hydroxypropionate concentration of 884.7 (369.2) uM in Blood?",
+    "answer": "Combined oxidative phosphorylation deficiency 14"
+  },
+  {
+    "id": 248,
+    "type": 5,
+    "question": "In Male, Children (1-13 years old), what disease might be indicated by a-Amino-D-ureidovaleric acid concentration of 15 uM in Blood?",
+    "answer": "Rheumatoid arthritis"
+  },
+  {
+    "id": 249,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by (S)-(+)-2-Hydroxypropanoic acid concentration of 1172.1 (683.4) uM in Blood?",
+    "answer": "Amish lethal microcephaly"
+  },
+  {
+    "id": 250,
+    "type": 5,
+    "question": "In Female, Adult (>18 years old), what disease might be indicated by (alpha)-Lactic acid concentration of 1172.1 (683.4) uM in Blood?",
+    "answer": "Lipoyltransferase 1 Deficiency"
+  }
+]
